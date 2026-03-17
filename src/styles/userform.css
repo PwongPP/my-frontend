@@ -1,0 +1,35 @@
+.userform-page {
+  display: flex;
+  justify-content: center;
+  padding: 32px 16px;
+  background: linear-gradient(180deg,#f3f6fb 0%, #ffffff 100%);
+  min-height: 100vh;
+}
+
+.userform-card {
+  width: 100%;
+  max-width: 980px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(19, 24, 38, 0.06);
+  padding: 18px 20px;
+}
+
+.userform-header {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.userform-header h2 {
+  margin: 0;
+  color: #0f172a;
+}
+
+.userform-header .subtitle {
+  color: #6b7280;
+  margin: 4px 0 0;
+}
+
+/* responsive tweaks */
+@media (max-width: 720px) {
+  .userform-card { padding: 12px; }
+}
